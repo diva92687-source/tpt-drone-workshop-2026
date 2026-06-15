@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+  color: #111827;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.gradient-bg {
+  background: linear-gradient(
+    135deg,
+    #ffffff 0%,
+    #f8fafc 30%,
+    #e0f2fe 70%,
+    #ffffff 100%
+  );
+}
+
+.hero-glow {
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  border-radius: 50%;
+  filter: blur(120px);
+  opacity: 0.25;
+}
+
+.orange-glow {
+  background: #ff6b00;
+}
+
+.blue-glow {
+  background: #0ea5e9;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  text-align: center;
+}
+
+.card {
+  background: white;
+  border-radius: 24px;
+  padding: 24px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.primary-btn{
+  background:linear-gradient(
+    135deg,
+    #ff6b00,
+    #ff8c00
+  );
+
+  color:white;
+  padding:18px 42px;
+  border-radius:999px;
+  font-weight:800;
+
+  box-shadow:
+  0 0 20px rgba(255,107,0,.5),
+  0 0 50px rgba(255,107,0,.4),
+  0 0 80px rgba(255,107,0,.3);
+
+  transition:.4s;
+}
+
+.primary-btn:hover{
+  transform:translateY(-4px) scale(1.05);
+
+  box-shadow:
+  0 0 30px rgba(255,107,0,.8),
+  0 0 70px rgba(255,107,0,.6),
+  0 0 120px rgba(255,107,0,.4);
+}
+
+.secondary-btn {
+  background: #0ea5e9;
+  color: white;
+  padding: 14px 28px;
+  border-radius: 999px;
+  font-weight: 700;
+}
